@@ -21,7 +21,7 @@
 # and paste the full result back in here. Re-run `make lint` before pushing —
 # a gdtoolkit bump can change formatting/lint output same as a Godot bump can
 # change compiler warnings.
-gdtoolkit==4.5.0
+gdtoolkit==4.8.0
 colorama==0.4.6
 docopt-ng==0.9.0
 lark==1.2.2
